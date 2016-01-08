@@ -30,7 +30,7 @@ The main view of the plugin at first shows a list of languages represented by fl
 ## groups view ##
 The default view, that will be shown upon entering the plugin.
 <br />
-<img width='320' src='http://mp-onlinevideos2.googlecode.com/svn/wiki/ScreenShots/Screenshot_B3W_AutoGroupByLanguage.jpg' />
+[[Screenshots/Screenshot_B3W_AutoGroupByLanguage.jpg]]
 ## sites view ##
 You can order the list of sites by Name or as defined in your local xml.<br />
 <img width='320' src='http://mp-onlinevideos2.googlecode.com/svn/wiki/ScreenShots/Screenshot_B3W_Sites_SmallIcons.jpg' />
@@ -91,6 +91,7 @@ The configuration form for the OnlineVideos plugin has four tabs where you can c
   * Select that group and add a new stream(<img width='16' src='http://mp-onlinevideos2.googlecode.com/svn/trunk/OnlineVideos.MediaPortal1/Resources/tv.png' />)
   * Fill the streamname, streamUrl (remember: this must be the direct url of the stream, and not some url to a page with a flashplayer playing that stream), and optionally the url of the logo.
   * Save, Start Mediaportal and enjoy.
+
 ## Codecs ##
 On the Codec tab, you can test your system for playback of different video types. If playback succeeds here, it will tell you what filter is used to split the file into audio and video and you should have no problems playing files of that type in MediaPortal.
 
