@@ -86,7 +86,7 @@ The configuration form for the OnlineVideos plugin has four tabs where you can c
   * edit settings that the util of that site exposes (e.g. quality for videos on YouTube)<br />[[Screenshots/Screenshot_Configuration.png]]
 
 ### How to add live-streams ###
-  * Create a new site ( [test](../blob/master/OnlineVideos.MediaPortal1/Resources/Add.png) ) or select the site where you want to add the live streams and press Edit ([[../blob/master/OnlineVideos.MediaPortal1/Resources/Resources/edit.png]]).
+  * Create a new site ([[../raw/master/OnlineVideos.MediaPortal1/Resources/Add.png]]) or select the site where you want to add the live streams and press Edit ([[../blob/master/OnlineVideos.MediaPortal1/Resources/Resources/edit.png]]).
   * Create a new group ([[../blob/master/OnlineVideos.MediaPortal1/Resources/Resources/NewFolder.png]]) in the lower part and fill the name and optional url of a logo
   * Select that group and add a new stream([[../blob/master/OnlineVideos.MediaPortal1/Resources/Resources/tv.png]])
   * Fill the streamname, streamUrl (remember: this must be the direct url of the stream, and not some url to a page with a flashplayer playing that stream), and optionally the url of the logo.
