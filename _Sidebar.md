@@ -1,5 +1,3 @@
-[Home](Home)
-
-[SiteParser](SiteParser)
-
-[CreateRegex](CreateRegex)
+[Home](Home)  
+[SiteParser](SiteParser)  
+[CreateRegex](CreateRegex)  
