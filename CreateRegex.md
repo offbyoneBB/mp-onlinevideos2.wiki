@@ -1,7 +1,15 @@
 # Table of Contents #
-[Description]
-[ImageUrl]
-
+* [Description](#description)
+* [Regex-shortcuts](#regex-shortcuts)
+  * [For Categories/Subcategories](#-categories-subcategories)
+  * [For videos](#for-videos)
+  * [For next page](#for-next-page)
+  * [For the Video URL](#for-the-video-url)
+  * [For Playlist Url](#for-playlist-url)
+  * [For File Url](#for-file-url)
+  * [For all](#for-all)
+  
+  
 # Description #
 
 This part of the program is used as an aid to get the correct regex for the various parts of the configuraion.
