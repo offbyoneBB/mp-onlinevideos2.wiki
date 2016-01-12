@@ -1,11 +1,11 @@
 # Table of Contents #
-[Introduction](#introduction)
-[Description](#description)
-  [Cookies](#cookies)
-  [Force Utf8 Encoding](#forceutf8encoding)
-[Menu Items](#menuitems)
-[Step by step (simple version)](#stepbystepsimpleversion)
-[Video](#video)
+* [Introduction](#introduction)
+* [Description](#description)
+** [Cookies](#cookies)
+** [Force Utf8 Encoding](#forceutf8encoding)
+* [Menu Items](#menuitems)
+* [Step by step (simple version)](#stepbystepsimpleversion)
+* [Video](#video)
 
 # Introduction #
 
@@ -120,9 +120,6 @@ Sometimes this doesn't work because there are "?" present in the rtmpurl or in t
 ```
 <item key="fileUrlFormatString"><![CDATA[{0} playpath={1}&app={2}]]></item>
 ```
-### Footest ###
-### footest2 ###
-
 
 The following parameters are supported:
   * rtmpurl
