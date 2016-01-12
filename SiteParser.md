@@ -1,8 +1,8 @@
 # Table of Contents #
 * [Introduction](#introduction)
 * [Description](#description)
-*     [Cookies](#cookies)
-*     [Force Utf8 Encoding](#forceutf8encoding)
+  * [Cookies](#cookies)
+  * [Force Utf8 Encoding](#forceutf8encoding)
 * [Menu Items](#menuitems)
 * [Step by step (simple version)](#stepbystepsimpleversion)
 * [Video](#video)
