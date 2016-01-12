@@ -3,10 +3,9 @@
 [Menu Items]
 [Footest][]
 
-[Footest][a]
+[Footestj](#Footest)
 [Bartestje](#Bartest)
 
-### Footest ###
 
 ## Bartest
 
@@ -218,6 +217,7 @@ Sometimes this doesn't work because there are "?" present in the rtmpurl or in t
 ```
 <item key="fileUrlFormatString"><![CDATA[{0} playpath={1}&app={2}]]></item>
 ```
+### Footest ###
 
 
 The following parameters are supported:
