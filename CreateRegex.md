@@ -1,7 +1,7 @@
 # Table of Contents #
 * [Description](#description)
 * [Regex-shortcuts](#regex-shortcuts)
-  * [For Categories/Subcategories](#-categories-subcategories)
+  * [For Categories/Subcategories](#for-categories-subcategories)
   * [For videos](#for-videos)
   * [For next page](#for-next-page)
   * [For the Video URL](#for-the-video-url)
