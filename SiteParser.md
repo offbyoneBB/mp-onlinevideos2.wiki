@@ -1,6 +1,14 @@
 # Table of Contents #
-[Introduction]
+[Introduction][]
 [Menu Items]
+[Footest][]
+
+[Footest][a]
+[Bartestje](#Bartest)
+
+### Footest ###
+
+## Bartest
 
 # Introduction #
 
@@ -18,7 +26,7 @@ First of all, and the most important one is the baseurl: That must be the URL th
 Most of the time, this is the URL you type in your browser if you want to watch videos. However, sometimes this is buried a little deeper, and you have to use some other means to get that URL. To find the base URL you could use “Page Source”, normally in the “View” menu of your browser, or more advanced tools like Fiddler2. Fiddler2 is a free debugging program that logs all the HTTP traffic and allows identification of any unseen page calls.
 
 Once you have put the baseurl in its place, you are ready to find the categories.
-Click the "Create Regex" button in the Categories section [explanation](http://code.google.com/p/mp-onlinevideos2/wiki/CreateRegex), and start creating the Regex for it. When creating a Regex you search for a line in the html code from the baseurl that contains the item your looking for, in this case the ‘categories’. You then copy the full line into the editing box and substitute the item your looking for with the code from the dropdown list provided. You can then check the result by pressing the "Test<img width='16' src='http://mp-onlinevideos2.googlecode.com/svn/trunk/SiteParser/Resources/Intersect.png' /> " button.  You can remove excess html by using the “skip to char” substitution.  The [video](http://mp-onlinevideos2.googlecode.com/files/SiteParser.wmv) provides a good example of this process.
+Click the "Create Regex" button in the Categories section [explanation][CreateRegex], and start creating the Regex for it. When creating a Regex you search for a line in the html code from the baseurl that contains the item your looking for, in this case the ‘categories’. You then copy the full line into the editing box and substitute the item your looking for with the code from the dropdown list provided. You can then check the result by pressing the "Test[[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/Intersect.png]] " button.  You can remove excess html by using the “skip to char” substitution.  The [video](http://mp-onlinevideos2.googlecode.com/files/SiteParser.wmv) provides a good example of this process.
 Once complete, click on the "GetCats" button, and you'll see a "+" appearing at the right side (just left of "-site").
 You can also add static categories by clicking the "Static Categories" button.
 
@@ -107,7 +115,7 @@ It's located [here](http://mp-onlinevideos2.googlecode.com/files/SiteParser.wmv)
 
 The SiteParser is a tool that can be used for creating the necessary configuration parameters to add to the OnlineVideoSites.xml
 
-You can start the siteparser by clicking this <img width='16' src='http://mp-onlinevideos2.googlecode.com/svn/trunk/OnlineVideos.MediaPortal1/Resources/CreateSite.png' /> button in the Online Videos Configuration, Sites-Tab
+You can start the siteparser by clicking this [[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/CreateSite.png]] button in the Online Videos Configuration, Sites-Tab
 Or start the program "Onlinevideos.SiteCreator" in the Mediaportal Installation directory
 
 # Description #
@@ -119,7 +127,7 @@ First of all, and the most important one is the baseurl: That must be the URL th
 Most of the time, this is the URL you type in your browser if you want to watch videos. However, sometimes this is buried a little deeper, and you have to use some other means to get that URL. To find the base URL you could use “Page Source”, normally in the “View” menu of your browser, or more advanced tools like Fiddler2. Fiddler2 is a free debugging program that logs all the HTTP traffic and allows identification of any unseen page calls.
 
 Once you have put the baseurl in its place, you are ready to find the categories.
-Click the "Create Regex" button in the Categories section [explanation](http://code.google.com/p/mp-onlinevideos2/wiki/CreateRegex), and start creating the Regex for it. When creating a Regex you search for a line in the html code from the baseurl that contains the item your looking for, in this case the ‘categories’. You then copy the full line into the editing box and substitute the item your looking for with the code from the dropdown list provided. You can then check the result by pressing the "Test<img width='16' src='http://mp-onlinevideos2.googlecode.com/svn/trunk/SiteParser/Resources/Intersect.png' /> " button.  You can remove excess html by using the “skip to char” substitution.  The [video](http://mp-onlinevideos2.googlecode.com/files/SiteParser.wmv) provides a good example of this process.
+Click the "Create Regex" button in the Categories section [explanation](http://code.google.com/p/mp-onlinevideos2/wiki/CreateRegex), and start creating the Regex for it. When creating a Regex you search for a line in the html code from the baseurl that contains the item your looking for, in this case the ‘categories’. You then copy the full line into the editing box and substitute the item your looking for with the code from the dropdown list provided. You can then check the result by pressing the "Test[[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/Intersect.png]] " button.  You can remove excess html by using the “skip to char” substitution.  The [video](http://mp-onlinevideos2.googlecode.com/files/SiteParser.wmv) provides a good example of this process.
 Once complete, click on the "GetCats" button, and you'll see a "+" appearing at the right side (just left of "-site").
 You can also add static categories by clicking the "Static Categories" button.
 
