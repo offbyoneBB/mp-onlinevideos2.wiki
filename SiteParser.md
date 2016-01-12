@@ -23,7 +23,7 @@ First of all, and the most important one is the baseurl: That must be the URL th
 Most of the time, this is the URL you type in your browser if you want to watch videos. However, sometimes this is buried a little deeper, and you have to use some other means to get that URL. To find the base URL you could use “Page Source”, normally in the “View” menu of your browser, or more advanced tools like Fiddler2. Fiddler2 is a free debugging program that logs all the HTTP traffic and allows identification of any unseen page calls.
 
 Once you have put the baseurl in its place, you are ready to find the categories.
-Click the "Create Regex" button in the Categories section [explanation][CreateRegex], and start creating the Regex for it. When creating a Regex you search for a line in the html code from the baseurl that contains the item your looking for, in this case the ‘categories’. You then copy the full line into the editing box and substitute the item your looking for with the code from the dropdown list provided. You can then check the result by pressing the "Test[[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/OnlineVideos.MediaPortal1/Resources/Intersect.png]] " button.  You can remove excess html by using the “skip to char” substitution.  The [video](http://mp-onlinevideos2.googlecode.com/files/SiteParser.wmv) provides a good example of this process.
+Click the "Create Regex" button in the Categories section [explanation](CreateRegex), and start creating the Regex for it. When creating a Regex you search for a line in the html code from the baseurl that contains the item your looking for, in this case the ‘categories’. You then copy the full line into the editing box and substitute the item your looking for with the code from the dropdown list provided. You can then check the result by pressing the "Test[[https://raw.githubusercontent.com/offbyoneBB/mp-onlinevideos2/master/SiteParser/Intersect.png]] " button.  You can remove excess html by using the “skip to char” substitution.  The [video](http://mp-onlinevideos2.googlecode.com/files/SiteParser.wmv) provides a good example of this process.
 Once complete, click on the "GetCats" button, and you'll see a "+" appearing at the right side (just left of "-site").
 You can also add static categories by clicking the "Static Categories" button.
 
@@ -43,12 +43,12 @@ VideoUrl:
 This is a 3-step process:
 
 1: "GetVideoUrl" here you can transform the url from the VideoList to a more suitable string (not necessary a valid url) e.g. extract the id from the url
-[Explanation of dropdownlist items](http://code.google.com/p/mp-onlinevideos2/wiki/CreateRegex?ts=1300917626&updated=CreateRegex#For_the_Video_URL)
+[Explanation of dropdownlist items](CreateRegex#forthevideourl)
 
 2: "GetPlayListUrl" to be documented
 
 3: "GetFileUrl" here you can parse the html-result of the previous steps to extract the final url.
-[Explanation of dropdownlist items](http://code.google.com/p/mp-onlinevideos2/wiki/CreateRegex?ts=1300917626&updated=CreateRegex#For_File_Url:)
+[Explanation of dropdownlist items](CreateRegex#forfileurl)
 In that case you can specify the Formatted name at FileUrlNameFormatString.
 Also you can enable parsing redirected urls with getRedirectedFileUrl, and fill in data to put in a http-POST message (in fileUrlPostString)
 
@@ -76,7 +76,7 @@ They are explained in detail [here][CreateRegex#Regexshortcuts]
 # Step by step (simple version) #
 
   1. for baseurl: fill the URL of the page with the categories on it
-  1. click on "Create Regex" on the "Category" tab, and create the regex [explanation](http://code.google.com/p/mp-onlinevideos2/wiki/CreateRegex)
+  1. click on "Create Regex" on the "Category" tab, and create the regex [explanation](CreateRegex)
   1. click on "GetCats" on the "Category" tab. You should now see the categories listed under "site" at the right panel
   1. if there are subcategories present then select a category, and goto the subcategories tab, if notL skip next step
   1. click on "Create Regex" and after that on GetSubcats. then select a subcategory

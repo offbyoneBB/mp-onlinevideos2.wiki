@@ -17,7 +17,7 @@ The videos/streams can be discovered by reading RSS feeds, parsing HTML, program
   * multiple quality playback choices
   * add videos and categories to a Favorites site
   * play all videos currently shown
-  * play with Windows Media Player, [VLC media player](http://www.videolan.org/vlc/')
+  * play with Windows Media Player, [VLC media player](http://www.videolan.org/vlc/)
   * automatic updating of sites (with restarting)
   * integrated SiteManager to add and remove sites
   * configuration of plugin and site settings (without restarting)
