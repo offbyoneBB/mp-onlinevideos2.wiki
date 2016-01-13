@@ -29,7 +29,7 @@ Clicking on a site in the SiteManager gives you the possibility to update only t
 If you have repeated errors on a site, checked that your are not having codec problems (try to download or play different videos with VLC/WMP via context menu (F9)), and the website is actually available in the browser, you can write a small report informing the site creator that it is broken in MediaPortal or Configuration. Please make sure that your provided description is helpfull. Additionally you can post a logfile in the forum.
 
 # Screenshots #
-[[ScreenShots/Screenshot_B3W_SiteManager_SideMenu.jpg]]
+[[Screenshots/Screenshot_B3W_SiteManager_SideMenu.jpg]]
 
 
-[[ScreenShots/Screenshot_B3W_SiteManager_ContextMenu.jpg]]
+[[Screenshots/Screenshot_B3W_SiteManager_ContextMenu.jpg]]
