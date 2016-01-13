@@ -1,5 +1,6 @@
 [Home](Home)  
 [SiteParser](SiteParser)  
 [CreateRegex](CreateRegex)  
-[Skinning](Skinning)
-[Screenshots](ScreenShots)
+[Skinning](Skinning)  
+[LoadParameter](LoadParameter)  
+[Screenshots](ScreenShots)  
